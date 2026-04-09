@@ -1,0 +1,48 @@
+/* 
+   This is a scaffold CSS file for the image carousel project.
+   You'll need to add styles here to create an attractive and functional carousel.
+   Consider styling elements such as:
+   - The main container for the carousel
+   - The image display area
+   - The navigation buttons (previous and next)
+   
+
+   Remember to use appropriate selectors to target your HTML elements,
+   and feel free to be creative with colors, layouts, and transitions!
+*/
+body {
+   background: linear-gradient(45deg, #4158D0, #C850C0, #FFCC70);
+   display: flex;
+   justify-content: center;
+   align-items: center;
+   height: 100vh;
+   background-color: #f1c3de;
+}
+
+.carousel-container {
+   display: flex;
+   align-items: center;
+   gap: 20px;
+   background: white;
+   padding: 20px; 
+   border-radius: 10px;
+   box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+.carousel-image {
+   width: 300px;
+   height: 200px;
+   object-fit: cover;
+   border-radius: 10px;
+}
+.carousel-button {
+   background: #333;
+   border: none;
+   color: white;
+   padding: 15px;
+   cursor: pointer;
+   font-size: 20px;
+   border-radius: 50%;
+}
+.carousel-button:hover {
+   background: #555;
+}
